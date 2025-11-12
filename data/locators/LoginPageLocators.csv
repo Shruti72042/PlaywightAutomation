@@ -1,0 +1,8 @@
+signIn_Btn, text=Login
+email_field, #email
+login_button,#otp-login-btn
+dashboard_text,text=Dashboard
+search_input,#search
+search_button,#searchBtn
+product_title,.product-title
+cart_button,#cart
